@@ -1,1 +1,1 @@
-Welcome to the machine_learning wiki!
+- [[ 資料作成/公開について | post ]]
